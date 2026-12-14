@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # City Bus Route Optimiser (DSA II)
 
 **Live Demo (GitHub Pages):** https://akshay7483.github.io/City-Bus-Route-Optimiser/  
@@ -77,3 +78,6 @@ The included `data/bmtc_network.json` dataset (loaded by `bus_data.py`) was extr
 - **Abhishek5426** — https://github.com/Abhishek5426
 - **kumarbidari** — https://github.com/kumarbidari
 - **krishnamurthyu** — https://github.com/krishnamurthyu
+=======
+# City-Bus-Route-Optimizer
+>>>>>>> origin/main
