@@ -70,3 +70,9 @@ The included `data/bmtc_network.json` dataset (loaded by `bus_data.py`) was extr
 - **Distances:** Derived directly from GTFS `stop_times.txt` `shape_dist_traveled` (cumulative shape metres converted to km).
 - **Consolidation:** Multiple platform `stop_id`s sharing the exact same canonical BMTC stop name (e.g., `Kempegowda Bus Station(Majestic/KBS)`) are merged into a single transfer vertex.
 - **Note:** As documented in `Vonter/bmtc-gtfs`, the upstream Namma BMTC 2.0 feed is unofficial and schedules/timetables may vary from live street operations.
+
+## Team & Contributors
+
+- **Akshay7483** — https://github.com/Akshay7483
+- **Abhishek5426** — https://github.com/Abhishek5426
+- **kumarbidari** — https://github.com/kumarbidari
